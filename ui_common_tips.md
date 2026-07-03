@@ -103,7 +103,7 @@ Use StatefulBuilder to use setState inside Dialog and update Widgets only inside
                         Expanded(
                             child: Text(
                           "Exposición adicional",
-                          style: Theme.of(context).textTheme.caption,
+                          style: Theme.of(context).textTheme.bodySmall,
                         )),
                         Switch(
                             activeColor: Theme.of(context).primaryColor,
@@ -118,8 +118,8 @@ Use StatefulBuilder to use setState inside Dialog and update Widgets only inside
                     ),
                     Padding(
                       padding: const EdgeInsets.all(8.0),
-                      child: RaisedButton(
-                        child: Text("Guardar"),
+                      child: ElevatedButton(
+                        child: const Text("Guardar"),
                         onPressed: () {
                           if (_formKey.currentState!.validate()) {
                             _formKey.currentState!.save();
@@ -135,5 +135,17 @@ Use StatefulBuilder to use setState inside Dialog and update Widgets only inside
           });
         });
 ```
+
+## Platform Autofill & AutofillGroup
+
+When building login or sign-up forms, it is essential to support native password managers and platform autofill. This prevents password entry friction and typographical errors.
+
+Key features to implement:
+* Wrap input forms in an `AutofillGroup`.
+* Add specific `autofillHints` (e.g. `AutofillHints.email`, `AutofillHints.password`).
+* Trigger native prompt updates via `TextInput.finishAutofillContext(shouldSave: true)` upon form submission success.
+
+See the detailed **[Platform Autofill Guide](autofill.md)** for best practices, OS-level configurations, and a complete code example.
+
 
 

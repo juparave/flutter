@@ -1,31 +1,58 @@
-# Flutter notes
+# Flutter Knowledge Base & Reference Guide
 
-## .hgignore file
+Welcome to the Flutter reference knowledge base! This is a curated collection of setup guides, design patterns, UI tips, state management strategies, and platform-specific configurations for Flutter developers.
 
-[.hgignore](hgignore)
+---
 
-## Index
+## 📚 Table of Contents
 
-* [Troubleshooting Flutter](troubleshooting.md)
-* [Downloads](download_file.md)
-* [Ruby](ruby.md)
-* [Upload images to server](upload_image.md)
-* [Theming](theming.md)
-* [Firebase Auth](firebase_auth.md)
-* [UI common tips](ui_common_tips.md)
-* [Layouts](layouts.md)
-* [Futures](futures.md)
-* [Font tips](fonts.md)
-* [macOS](macos.md)
-* [appBar](app_bar.md)
-* [iOS](ios.md)
-* [Android](android.md)
-* [iOS CI with fastlane](fastlane_ref.md)
-* [Riverpod best practices](riverpod_best_practices.md)
+### 🚀 Getting Started & Setup
+* 📦 **[Installing Flutter & Dart](#installing-flutter-and-dart-in-linux)** - Step-by-step setup guide for Linux using Flutter Version Manager (FVM).
+* 🆕 **[Create a New App](#create-a-new-app)** - Best practice CLI commands for initializing skeleton apps, setting package/bundle IDs, and localization.
+* 🔤 **[Setting Application Name](#setting-application-name)** - Configuring user-facing display names for Android and iOS devices.
+* 🖼️ **[Launcher Icons](#launcher) & [Splashscreens](#icon-and-splashscreen)** - Customizing launcher icons, adaptive designs, and configuring high-quality native splash screens.
+* ⌨️ **[Using Neovim with Flutter](vim.md)** - Setting up Neovim (Lazy/Coc) for Flutter, essential plugins, and shortcut key commands.
+* 🔧 **[Mercurial Ignore Patterns](hgignore)** - Standard `.hgignore` configuration for Flutter projects.
 
-External links:
+### 📱 Platform Guides
+* 🤖 **[Android Development](android.md)** - Keystore generation, app signing, and platform-specific configurations.
+* 🍎 **[iOS Development](ios.md)** - iOS platform settings, CocoaPods configurations, and environment setups.
+* 💻 **[macOS Desktop Support](macos.md)** - Enabling desktop support and target-specific notes.
+* 🌐 **[Flutter Web Development](flutter_web.md)** - File uploading hooks, libraries, and web-specific gotchas.
+
+### 🎨 User Interface & Experience
+* 💡 **[UI Common Tips](ui_common_tips.md)** - Changing status bar colors, locking screen orientation, and managing modal Dialog states.
+* 🔑 **[Platform Autofill Guide](autofill.md)** - Implementing secure native autofill, credential groups, and committing login details on success.
+* 🔝 **[AppBar Customization](app_bar.md)** - Designing responsive, styled, and customized AppBars.
+* 📐 **[Layout Best Practices](layouts.md)** - Structural layout tips and responsive design advice.
+* 🎨 **[Theming Flutter](theming.md)** - Global ThemeData setups, color schemes, and system styling.
+* 🔠 **[Custom Font Tips](fonts.md)** - Embedding and declaring custom typography in `pubspec.yaml`.
+
+### ⚙️ State Management & Asynchronous
+* 🌊 **[Riverpod Best Practices](riverpod_best_practices.md)** - Core state management guidelines and architectural designs.
+* ⚡ **[Riverpod 2026 Patterns](riverpod_2026_patterns.md)** - Modern codegen (`riverpod_generator` 4.0), unified Ref, AsyncNotifier, and v3.x migration.
+* ⏳ **[Working with Futures](futures.md)** - Clean asynchronous computation and FutureBuilder tips.
+
+### 🔐 Backend & Core Features
+* 👤 **[Firebase Authentication](firebase_auth.md)** - Native Firebase Auth setups, dependencies, and authentication calls.
+* 💬 **[PocketBase SSE Chat Feature](chat_implementation_guide.md)** - Step-by-step implementation of real-time chat utilizing Server-Sent Events (SSE).
+* 🔄 **[PocketBase Relation Migration](pocketbase_expand_migration_guide.md)** - Migration guide for accessing expanded relation records with PocketBase v0.23+.
+* 📥 **[Downloading Files](download_file.md)** - Managing file downloads, caches, and storage permissions.
+* 📤 **[Uploading Files & Images](upload_image.md)** - Multi-part form-data uploads to remote servers.
+
+### 📦 CI/CD, Publishing & Tooling
+* 🚀 **[iOS CI/CD with Fastlane](fastlane_ref.md)** - Automated provisioning profiles, lanes, and App Store Connect uploading.
+* 🚀 **[Publishing Guide](publishing.md)** - Compilation commands, bitcode issues, and Xcode build settings.
+* 💎 **[Ruby & Fastlane Setup](ruby.md)** - Managing Ruby versions, Rbenv, and Bundler for iOS utilities.
+* 🩺 **[Troubleshooting Flutter](troubleshooting.md)** - Solutions for common build issues, cache cleaning, and compiler errors.
+
+---
+
+### External links:
 
 * [TDD in Flutter](https://q.agency/blog/tdd-in-flutter-with-example-application-using-riverpod-and-firebase)
+
+---
 
 
 ## Installing Flutter and Dart in linux
