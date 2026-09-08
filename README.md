@@ -37,6 +37,7 @@ Welcome to the Flutter reference knowledge base! This is a curated collection of
 * 👤 **[Firebase Authentication](firebase_auth.md)** - Native Firebase Auth setups, dependencies, and authentication calls.
 * 💬 **[PocketBase SSE Chat Feature](chat_implementation_guide.md)** - Step-by-step implementation of real-time chat utilizing Server-Sent Events (SSE).
 * 🔄 **[PocketBase Relation Migration](pocketbase_expand_migration_guide.md)** - Migration guide for accessing expanded relation records with PocketBase v0.23+.
+* 🗺️ **[Google Places API (New)](google_places.md)** - Server-proxied discovery: the browser-vs-server key trap, field masks as cost control, atomic quota enforcement, caching policy limits, and stale-GPS pitfalls.
 * 📥 **[Downloading Files](download_file.md)** - Managing file downloads, caches, and storage permissions.
 * 📤 **[Uploading Files & Images](upload_image.md)** - Multi-part form-data uploads to remote servers.
 
