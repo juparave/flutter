@@ -1,3 +1,8 @@
+---
+title: Mobile architecture with Jornaval
+parent: App architecture
+---
+
 # Starting Jornaval with TeloPromo as a Flutter reference
 
 TeloPromo lets a promoter collect visit evidence offline. In Jornaval, tapping **Registrar salida** asks the server to close a worker’s shift at server time. That difference determines what the app can promise when the network drops. Start a fresh Android and iOS project in `app/` once the native contract is agreed. Reuse TeloPromo’s startup, navigation and testing patterns.

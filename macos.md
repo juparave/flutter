@@ -1,3 +1,8 @@
+---
+title: macOS
+parent: Platform guides
+---
+
 # macOS dev
 
 ## Add desktop support to an existing Flutter project

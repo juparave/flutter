@@ -1,3 +1,8 @@
+---
+title: Firebase authentication
+parent: Features and UI
+---
+
 [back](README.md)
 # Firebase Auth
 

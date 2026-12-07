@@ -1,3 +1,8 @@
+---
+title: iOS
+parent: Platform guides
+---
+
 # iOS Flutter
 
 ## Deployment

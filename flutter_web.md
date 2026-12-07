@@ -1,3 +1,8 @@
+---
+title: Web
+parent: Platform guides
+---
+
 [back](README.md)
 # FLutter WEB
 

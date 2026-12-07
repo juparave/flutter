@@ -1,3 +1,8 @@
+---
+title: App bars
+parent: Features and UI
+---
+
 # Flutter AppBar tricks
 
 ### Set gradient background

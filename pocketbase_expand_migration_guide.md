@@ -1,3 +1,8 @@
+---
+title: PocketBase relations
+parent: Features and UI
+---
+
 # PocketBase Expand Field Migration Guide
 
 **Version:** 1.0

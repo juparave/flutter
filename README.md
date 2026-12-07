@@ -1,13 +1,18 @@
+---
+title: Getting started
+nav_order: 1
+permalink: /
+has_toc: false
+---
+
 # Flutter engineering reference
 
 ## Start a mobile app
 
-| Task | Guide | Ready when |
-|---|---|---|
-| Bootstrap Android and iOS | [Project setup](#project-setup) | The generated app runs on a target device and its starter test passes. |
-| Decide where code and state belong | [Mobile architecture with Jornaval and TeloPromo](mobile_architecture.md) | The team can trace a tap through the API, recover a lost response, and test an account switch. |
-| Create an Android upload key | [Android signing](android.md#create-the-upload-keystore) | The release bundle’s signer matches the team’s upload certificate. |
-| Distribute a test build | [Publishing](publishing.md) | A tester can install the intended version from Play internal testing or TestFlight. |
+- [Create a new Android and iOS app](#create-a-new-app)
+- [Plan startup, sessions and attendance recovery](mobile_architecture.md)
+- [Create an Android upload key](android.md#create-the-upload-keystore)
+- [Distribute a build with Play or TestFlight](publishing.md)
 
 ## Project setup
 
@@ -37,39 +42,13 @@ Keep translated messages in ARB resources, configure the supported locales and l
 
 ## Topic guides
 
-### 📱 Platform Guides
-* 🤖 **[Android Development](android.md)** - Keystore generation, app signing, and platform-specific configurations.
-* 🍎 **[iOS Development](ios.md)** - iOS platform settings, CocoaPods configurations, and environment setups.
-* 💻 **[macOS Desktop Support](macos.md)** - Enabling desktop support and target-specific notes.
-* 🌐 **[Flutter Web Development](flutter_web.md)** - File uploading hooks, libraries, and web-specific gotchas.
+<a id="-platform-guides"></a>
+<a id="-user-interface--experience"></a>
+<a id="-state-management--asynchronous"></a>
+<a id="-backend--core-features"></a>
+<a id="-cicd-publishing--tooling"></a>
 
-### 🎨 User Interface & Experience
-* 💡 **[UI Common Tips](ui_common_tips.md)** - Changing status bar colors, locking screen orientation, and managing modal Dialog states.
-* 🔑 **[Platform Autofill Guide](autofill.md)** - Implementing secure native autofill, credential groups, and committing login details on success.
-* 🔝 **[AppBar Customization](app_bar.md)** - Designing responsive, styled, and customized AppBars.
-* 📐 **[Layout Best Practices](layouts.md)** - Structural layout tips and responsive design advice.
-* 🎨 **[Theming Flutter](theming.md)** - Global ThemeData setups, color schemes, and system styling.
-* 🔠 **[Custom Font Tips](fonts.md)** - Embedding and declaring custom typography in `pubspec.yaml`.
-
-### ⚙️ State Management & Asynchronous
-* 🌊 **[Riverpod Best Practices](riverpod_best_practices.md)** - Core state management guidelines and architectural designs.
-* ⚡ **[Riverpod 2026 Patterns](riverpod_2026_patterns.md)** - Modern codegen (`riverpod_generator` 4.0), unified Ref, AsyncNotifier, and v3.x migration.
-* ⏳ **[Working with Futures](futures.md)** - Clean asynchronous computation and FutureBuilder tips.
-
-### 🔐 Backend & Core Features
-* 👤 **[Firebase Authentication](firebase_auth.md)** - Native Firebase Auth setups, dependencies, and authentication calls.
-* 💬 **[PocketBase SSE Chat Feature](chat_implementation_guide.md)** - Step-by-step implementation of real-time chat utilizing Server-Sent Events (SSE).
-* 🔄 **[PocketBase Relation Migration](pocketbase_expand_migration_guide.md)** - Migration guide for accessing expanded relation records with PocketBase v0.23+.
-* 🗺️ **[Google Places API (New)](google_places.md)** - Server-proxied discovery: the browser-vs-server key trap, field masks as cost control, atomic quota enforcement, caching policy limits, and stale-GPS pitfalls.
-* 🗄️ **[Drift & SQLite Versions](drift_sqlite_versions.md)** - Why valid Drift SQL (UPSERT, RETURNING, DROP COLUMN) crashes on old Android system SQLite, and how to bundle SQLite without losing the existing DB file.
-* 📥 **[Downloading Files](download_file.md)** - Managing file downloads, caches, and storage permissions.
-* 📤 **[Uploading Files & Images](upload_image.md)** - Multi-part form-data uploads to remote servers.
-
-### 📦 CI/CD, Publishing & Tooling
-* 🚀 **[iOS CI/CD with Fastlane](fastlane_ref.md)** - Automated provisioning profiles, lanes, and App Store Connect uploading.
-* 🚀 **[Publishing Guide](publishing.md)** - Android internal testing and iOS archive, export, and TestFlight.
-* 💎 **[Ruby & Fastlane Setup](ruby.md)** - Managing Ruby versions, Rbenv, and Bundler for iOS utilities.
-* 🩺 **[Troubleshooting Flutter](troubleshooting.md)** - Solutions for common build issues, cache cleaning, and compiler errors.
+[App architecture](architecture.md) · [Features and UI](features.md) · [Platform guides](platforms.md) · [Build and release](release.md)
 
 ### Development tools
 

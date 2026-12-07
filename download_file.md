@@ -1,3 +1,8 @@
+---
+title: File downloads
+parent: Features and UI
+---
+
 # Download files
 
 This document provides guidance on downloading files, such as XLSX files, in a

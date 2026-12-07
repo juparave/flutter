@@ -1,3 +1,8 @@
+---
+title: PocketBase chat
+parent: Features and UI
+---
+
 # Chat Feature Implementation Guide - PocketBase SSE
 
 ## Getting Started - Step by Step Implementation

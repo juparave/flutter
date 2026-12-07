@@ -1,3 +1,8 @@
+---
+title: Ruby for release tools
+parent: Build and release
+---
+
 # Ruby tips
 
 You don't have write permissions for the /Library/Ruby/Gems/2.3.0 directory. (mac user)

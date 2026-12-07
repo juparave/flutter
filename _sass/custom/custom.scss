@@ -1,0 +1,18 @@
+// Reserve a separate control area so long commands scroll clear of the copy button.
+div.highlighter-rouge {
+  padding-right: 2.75rem;
+  border: 1px solid $border-color;
+
+  div.highlight {
+    border: 0;
+  }
+
+  > button {
+    width: 2.75rem;
+    height: 2.75rem;
+    max-height: 100%;
+    box-sizing: border-box;
+    opacity: 1;
+    color: $link-color;
+  }
+}

@@ -1,6 +1,13 @@
+---
+title: Sign an Android app
+parent: Build and release
+---
+
 # Sign an Android App Bundle for Google Play
 
 With Play App Signing, the release team signs the upload with its **upload key**. Google signs the APKs installed by users with the **app signing key**. For an existing Play app, locate the registered upload keystore and compare its certificate in Play Console before building an update. A lost upload key can be reset through Play Console. [Android app signing](https://developer.android.com/studio/publish/app-signing)
+
+[Create the key](#create-the-upload-keystore) · [Configure Gradle](#connect-the-key-to-the-flutter-app) · [Build the bundle](#build-and-verify-the-bundle) · [Verify the signer](#verify-the-signer)
 
 ## Create the upload keystore
 
@@ -74,6 +81,13 @@ From the Flutter project directory, build the bundle and check its signature. Us
 
 ```sh
 flutter build appbundle --release
+```
+
+Flutter prints the path to the release AAB.
+
+### Verify the signer
+
+```sh
 jarsigner -verify build/app/outputs/bundle/release/app-release.aab
 keytool -printcert -jarfile build/app/outputs/bundle/release/app-release.aab
 ```

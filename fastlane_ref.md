@@ -1,3 +1,8 @@
+---
+title: iOS releases with Fastlane
+parent: Build and release
+---
+
 # Fastlane iOS CI/CD Setup Reference
 
 This guide documents the complete setup process for Fastlane with iOS CI/CD based on real-world implementation experience.
@@ -166,11 +171,11 @@ jobs:
       - name: Deploy to TestFlight
         working-directory: ./app/ios
         env:
-          APP_STORE_CONNECT_API_KEY_ID: ${{ secrets.APP_STORE_CONNECT_API_KEY_ID }}
-          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
-          APP_STORE_CONNECT_API_KEY_CONTENT: ${{ secrets.APP_STORE_CONNECT_API_KEY_CONTENT }}
-          GIT_AUTHORIZATION: ${{ secrets.GIT_AUTHORIZATION }}
-          MATCH_PASSWORD: ${{ secrets.MATCH_PASSWORD }}
+          APP_STORE_CONNECT_API_KEY_ID: {% raw %}${{ secrets.APP_STORE_CONNECT_API_KEY_ID }}{% endraw %}
+          APP_STORE_CONNECT_ISSUER_ID: {% raw %}${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}{% endraw %}
+          APP_STORE_CONNECT_API_KEY_CONTENT: {% raw %}${{ secrets.APP_STORE_CONNECT_API_KEY_CONTENT }}{% endraw %}
+          GIT_AUTHORIZATION: {% raw %}${{ secrets.GIT_AUTHORIZATION }}{% endraw %}
+          MATCH_PASSWORD: {% raw %}${{ secrets.MATCH_PASSWORD }}{% endraw %}
         run: bundle exec fastlane beta
 ```
 

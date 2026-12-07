@@ -1,3 +1,8 @@
+---
+title: Dart futures
+parent: App architecture
+---
+
 [back](README.md)
 # Dart Futures
 

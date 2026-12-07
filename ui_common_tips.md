@@ -1,3 +1,8 @@
+---
+title: Common UI patterns
+parent: Features and UI
+---
+
 [back](README.md)
 # UI common tips
 

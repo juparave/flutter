@@ -1,3 +1,8 @@
+---
+title: Drift and SQLite
+parent: Features and UI
+---
+
 [back](README.md)
 
 # Drift & SQLite Versions: Bundle Your Own SQLite

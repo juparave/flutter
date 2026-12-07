@@ -1,3 +1,8 @@
+---
+title: Google Places
+parent: Features and UI
+---
+
 [back](README.md)
 # Google Places API (New) — server-proxied discovery
 

@@ -1,3 +1,8 @@
+---
+title: File uploads
+parent: Features and UI
+---
+
 [back](README.md)
 # Upload images to server
 

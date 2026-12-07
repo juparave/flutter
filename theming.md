@@ -1,3 +1,8 @@
+---
+title: Theming
+parent: Features and UI
+---
+
 [back](README.md)
 # Theming flutter apps
 

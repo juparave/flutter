@@ -1,3 +1,8 @@
+---
+title: Troubleshooting
+parent: Getting started
+---
+
 [back](README.md)
 
 # Troubleshooting Flutter

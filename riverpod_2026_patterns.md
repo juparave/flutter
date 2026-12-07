@@ -1,3 +1,8 @@
+---
+title: Riverpod patterns
+parent: App architecture
+---
+
 # Flutter Riverpod 2025 Best Practices Guide
 
 **Project**: TeloPromo

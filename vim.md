@@ -1,3 +1,8 @@
+---
+title: Neovim
+parent: Getting started
+---
+
 # Using nvim
 
 ref: https://x-team.com/blog/neovim-flutter/

@@ -1,3 +1,8 @@
+---
+title: Play and TestFlight distribution
+parent: Build and release
+---
+
 # Distribute a Flutter release
 
 Run release commands from the directory containing `pubspec.yaml`. Set its `version` for this release, for example `1.2.0+41`. The suffix is the Android version code and iOS build number. Choose a new build number for each store upload. Run `flutter analyze` and `flutter test` against the same revision you plan to ship.

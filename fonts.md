@@ -1,3 +1,8 @@
+---
+title: Fonts
+parent: Features and UI
+---
+
 [back](README.md)
 # Font tips
 

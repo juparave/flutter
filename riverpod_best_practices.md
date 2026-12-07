@@ -1,3 +1,8 @@
+---
+title: Riverpod best practices
+parent: App architecture
+---
+
 # Flutter Riverpod Best Practices Guide - 2025
 
 ## Table of Contents
