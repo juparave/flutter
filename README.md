@@ -13,6 +13,8 @@
 
 Install the Flutter SDK and the toolchain for each target. Use macOS with Xcode for iOS. In a project with an existing SDK pin, use that version locally and in CI. With FVM, run `fvm install` from the directory containing `.fvmrc` and use `fvm flutter` for the commands below. [Flutter installation](https://docs.flutter.dev/install)
 
+### Create a new app
+
 For a new project, run these commands from the repository root. Replace `com.example` with the organization’s reverse-domain identifier and `jornaval` with the Dart package name. The final argument creates the mobile project in `app/`.
 
 ```sh
