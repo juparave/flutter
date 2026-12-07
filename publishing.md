@@ -1,88 +1,17 @@
-[back](README.md)
-# Publishing Flutter Apps
+# Distribute a Flutter release
 
-## iOS
+Run release commands from the directory containing `pubspec.yaml`. Set its `version` for this release, for example `1.2.0+41`. The suffix is the Android version code and iOS build number. Choose a new build number for each store upload. Run `flutter analyze` and `flutter test` against the same revision you plan to ship.
 
-To avoid Non-public API usage - The app references non-public symbols in Frameworks/Flutter.framework/Flutter: _ptrace. Clean workspace as follows
+## Android internal testing
 
-    $ flutter clean
-    $ rm -rf ios/Flutter/Flutter.framework
-    $ flutter build ios --release
-    
-Be sure to select Generic iOS device.
+1. Confirm the production application ID and environment in the release configuration. Create the upload key for a new app or obtain the registered key for an update. [Android signing and verification](android.md)
+2. Run `flutter build appbundle --release`. Verify the resulting AAB signature and upload certificate using the signing guide.
+3. In Play Console, create an internal testing release for that application, upload the verified AAB, and roll it out to the test group. Have a tester install from the opt-in link and confirm the version, sign-in and first server-backed action. [Flutter Android deployment](https://docs.flutter.dev/deployment/android)
 
-![GenericiOS Device](/assets/generic_ios_device.png)
+## iOS and TestFlight
 
+1. On macOS, open `ios/Runner.xcworkspace` and select the Runner target. Confirm the bundle identifier matches the App Store Connect record and select the distribution team under Signing & Capabilities.
+2. Run `flutter build ipa --release`. Flutter writes an archive under `build/ios/archive/` and, with distribution signing configured, an IPA under `build/ios/ipa/`.
+3. Upload the IPA with Transporter or distribute the archive through Xcode Organizer. After App Store Connect processes the build, assign it to a TestFlight group and verify installation on a physical device. [Flutter iOS deployment](https://docs.flutter.dev/deployment/ios) · [Fastlane automation](fastlane_ref.md)
 
-After that, create binary from Xcode **Product** -> **Archive**
-
-![Product -> Archive](/assets/product_archive.png)
-
-#### When in doubt, just wipe and reinstall, rather than manually deal with cascading dependencies.
-
-    $ rm -rf ios/Pods ios/Podfile.lock
-    $ rm ~/.pub-cache/hosted/pub.dartlang.org/
-    $ flutter clean
-    $ flutter packages get
-    $ pod repo update
-    $ cd ios
-    $ pod install
- 
-#### * Multiple commands produce 
-
-Workarounds
-There are two workarounds:
-
-1. Use the legacy build system . As noted by @gi097, open ios/Runner.xcworkspace, and change the build system to Legacy Build System.
-1. Use the new Xcode 10 build system.
-Open ios/Runner.xcworkspace
-Select the Runner project in the project navigator sidebar.
-In the main view, select the Runner target, then select the Build Phases tab.
-Expand the Embed Frameworks phase and select Flutter.framework from the embedded frameworks list.
-Click - to remove Flutter.framework from the list (be sure to keep App.framework).
-
-#### '...Release-iphoneos/FMDB/FMDB.framework/FMDB' does not contain bitcode
-
-Enable bitcode on Podfile
-
-```
-...
-post_install do |installer|
-  installer.pods_project.targets.each do |target|
-    target.build_configurations.each do |config|
-      config.build_settings['ENABLE_BITCODE'] = 'YES'
-      config.build_settings['SWIFT_VERSION'] = '4.2'
-    end
-  end
-end
-```
-
-#### Too many symbol files
-
-ref: [iOS newbie gotcha reminders](https://medium.com/ios-newbies/ios-swift-newbie-gotcha-reminders-5-too-many-symbol-files-1d3b20691f52)
-
-Enable *dwarf* for `DEBUG_INFORMATION_FORMAT` on Podfile
-
-```
-...
-post_install do |installer|
-  installer.pods_project.targets.each do |target|
-    target.build_configurations.each do |config|
-      config.build_settings['ENABLE_BITCODE'] = 'YES'
-      config.build_settings['SWIFT_VERSION'] = '4.2'
-      config.build_settings['DEBUG_INFORMATION_FORMAT'] = 'dwarf'
-    end
-  end
-end
-...
-```
-
-## Android
-
-https://play.google.com/apps/publish
-
-
-#### Build app bundle
-
-    $ flutter clean
-    $ flutter build appbundle
+[Flutter reference](README.md)
